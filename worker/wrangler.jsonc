@@ -1,0 +1,21 @@
+
+{
+  "$schema": "../node_modules/wrangler/config-schema.json",
+  "name": "eshan-portfolio-counter",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-21",
+  "observability": {
+    "enabled": true
+  },
+  "vars": {
+    "ALLOWED_ORIGIN": "http://localhost:5173"
+  },
+  "d1_databases": [
+    {
+      "binding": "eshan_portfolio_db",
+      "database_name": "eshan-portfolio-db",
+      "database_id": "e55afdfa-ad01-45e2-b557-9bad5c155700",
+      "migrations_dir": "migrations"
+    }
+  ]
+}
