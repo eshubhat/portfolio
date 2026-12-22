@@ -3,7 +3,7 @@ import { useEffect, useState } from "react";
 import {
   getVisitorCount,
   recordVisitor,
-} from "../services/VisitorCounter";
+} from "../services/visitorCounter.ts";
 
 type VisitorCountState = {
   total: number | null;
