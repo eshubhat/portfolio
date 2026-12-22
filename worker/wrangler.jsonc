@@ -7,12 +7,18 @@
   "observability": {
     "enabled": true
   },
+  "assets": {
+    "directory": "../dist",
+    "binding": "ASSETS",
+    "not_found_handling":"single-page-application",
+    "run_worker_first": ["/api/*"]  
+  },
   "vars": {
     "ALLOWED_ORIGIN": "http://localhost:5173"
   },
   "d1_databases": [
     {
-      "binding": "eshan_portfolio_db",
+      "binding": "DB",
       "database_name": "eshan-portfolio-db",
       "database_id": "e55afdfa-ad01-45e2-b557-9bad5c155700",
       "migrations_dir": "migrations"
