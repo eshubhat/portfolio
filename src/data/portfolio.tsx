@@ -1,4 +1,3 @@
-
 export const portfolio = {
   name: "Eshan Bhat",
   role: "Full-Stack & AI Engineer",
@@ -40,14 +39,7 @@ export const portfolio = {
     },
     {
       category: "Databases & Tools",
-      items: [
-        "PostgreSQL",
-        "MongoDB",
-        "Redis",
-        "Prisma",
-        "Mongoose",
-        "BullMQ",
-      ],
+      items: ["PostgreSQL", "MongoDB", "Redis", "Prisma", "Mongoose", "BullMQ"],
     },
     {
       category: "Cloud & DevOps",
@@ -96,13 +88,7 @@ export const portfolio = {
       category: "Legal Technology · AI · Full Stack",
       description:
         "A legal technology platform incorporating AI-assisted research and retrieval workflows to help users work with legal information.",
-      technologies: [
-        "Next.js",
-        "React",
-        "TypeScript",
-        "RAG",
-        "Vector Search",
-      ],
+      technologies: ["Next.js", "React", "TypeScript", "RAG", "Vector Search"],
       featured: true,
     },
     {
@@ -110,12 +96,7 @@ export const portfolio = {
       category: "Recruitment · Full Stack",
       description:
         "A recruitment platform with job and application workflows, multi-job drives and communication features connecting universities and employers.",
-      technologies: [
-        "NestJS",
-        "TypeORM",
-        "PostgreSQL",
-        "Socket.IO",
-      ],
+      technologies: ["NestJS", "TypeORM", "PostgreSQL", "Socket.IO"],
       featured: true,
     },
     {
@@ -123,13 +104,7 @@ export const portfolio = {
       category: "Real-time · WebRTC",
       description:
         "A real-time collaboration and recording application built around browser-based communication and media workflows.",
-      technologies: [
-        "React",
-        "TypeScript",
-        "Node.js",
-        "WebRTC",
-        "WebSockets",
-      ],
+      technologies: ["React", "TypeScript", "Node.js", "WebRTC", "WebSockets"],
       featured: true,
     },
   ],
@@ -138,8 +113,12 @@ export const portfolio = {
     heading: "Have an interesting problem to solve?",
     description:
       "I'm always interested in connecting with people building thoughtful products and solving meaningful engineering challenges.",
-    // Add your real email address before publishing.
-    email: "",
-    links: [] as { label: string; url: string }[],
+    email: "eshubhat03@gmail.com",
+    links: [
+      {
+        label: "GitHub",
+        url: "https://github.com/eshubhat",
+      },
+    ] as { label: string; url: string }[],
   },
 } as const;
